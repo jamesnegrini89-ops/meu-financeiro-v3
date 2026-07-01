@@ -1,0 +1,44 @@
+MEU FINANCEIRO PWA — VERSÃO 3
+
+ARQUIVOS PRINCIPAIS
+- index.html
+- css/styles.css
+- js/data.js
+- js/dashboard.js
+- js/transactions.js
+- js/budget.js
+- js/app.js
+- manifest.webmanifest
+- service-worker.js
+- icon-192.png
+- icon-512.png
+- icon-maskable-512.png
+
+ATUALIZAÇÃO NO GITHUB
+1. Faça um backup JSON no aplicativo instalado.
+2. Abra o mesmo repositório do GitHub.
+3. Envie todos os arquivos e pastas deste pacote, mantendo os nomes.
+4. Substitua os arquivos antigos quando o GitHub solicitar.
+5. Não altere a configuração do GitHub Pages.
+6. Aguarde a publicação.
+7. Abra o aplicativo conectado à internet.
+8. Quando aparecer o aviso de nova versão, toque em "Atualizar agora".
+
+PRESERVAÇÃO DOS DADOS
+Esta versão mantém a mesma chave de LocalStorage da versão anterior:
+meu_financeiro_saude_v2
+
+Por isso, os registros existentes devem ser carregados automaticamente no mesmo
+aparelho e no mesmo endereço do GitHub Pages. Mesmo assim, faça backup antes.
+
+FUNCIONAMENTO OFFLINE
+O Service Worker armazena o HTML, CSS, JavaScript, manifesto e ícones no aparelho.
+Depois de abrir online ao menos uma vez, o aplicativo pode funcionar sem internet.
+
+PRIVACIDADE
+Não envie backups JSON ao repositório público. Os registros ficam localmente no aparelho.
+
+
+VERSÃO FÁCIL PARA CELULAR
+Nesta pasta, todos os arquivos ficam na raiz para facilitar o envio pelo navegador
+do Android. Não é necessário criar as pastas css ou js no GitHub.
